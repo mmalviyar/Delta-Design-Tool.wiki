@@ -32,7 +32,7 @@ Constraints	Thermal		No more than two adjacent red deltas
 
 To judge and compare the designs of residence by participants analytically, we developed a normalized design score based on FOS and cost, calculated in Equations 1-3. The design score varies from 0 (lowest score) to 1 (highest score), such that if the design does not meet the requirement, the client satisfaction score is zero. The normalized design score is given by
 
-![](http://chart.apis.google.com/chart?cht=tx&chl=g(x)=1 -0.5*(F(x) + C(x)))
+![](http://chart.apis.google.com/chart?cht=tx&chl=g(x)=1-0.5*(F(x)+C(x)))
 g(x)= 1-0.5*(F(x)+C(x))
 	
 (1)
