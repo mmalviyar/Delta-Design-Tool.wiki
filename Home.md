@@ -20,15 +20,16 @@ As a researcher, you can define you own objective function to evaluate the perfo
 
 **Main Objective**
 
-*       Cost		Cost of the design should be less than 500
-* 	Strength		Minimum factor of safety of the design should be greater than 1
+* Cost: Cost of the design should be less than 500
+* Strength: Minimum factor of safety of the design should be greater than 1
 
 **Constraints**	
-*       Thermal		No more than two adjacent red deltas 
-* 	Aesthetic		No more than three adjacent blue deltas
-* 	Smoother Exterior and an Angular Interior
-* 	Total number of blue deltas may not exceed 60% of the total number of deltas
-* 	Spatial		Doorway length must be between 5 and 10m
+*       Thermal: No more than two adjacent red deltas 
+* 	Aesthetics: 
+        *       No more than three adjacent blue deltas
+        * 	Smoother Exterior and an Angular Interior
+        * 	Total number of blue deltas may not exceed 60% of the total number of deltas
+* 	Spatial	: Doorway length must be between 5 and 10m
 * 	Minimum Interior Area of 100 quarter-deltas
 
 To judge and compare the designs of residence by participants analytically, we developed a normalized design score based on FOS and cost, calculated in Equations 1-3. The design score varies from 0 (lowest score) to 1 (highest score), such that if the design does not meet the requirement, the client satisfaction score is zero. The normalized design score is given by
