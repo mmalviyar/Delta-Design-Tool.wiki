@@ -34,13 +34,13 @@ To judge and compare the designs of residence by participants analytically, we d
 
 ![](http://chart.apis.google.com/chart?cht=tx&chl=g(x)=1-0.5*(F(x)+C(x)))
 g(x)= 1-0.5*(F(x)+C(x))
-	
-(1)
-where the Factor of Safety, F(x), and cost  C(x)  of the design are governed by 	
+
+where the Factor of Safety, F(x), and cost  C(x)  of the design are governed by
+ 	
 ![](http://chart.apis.google.com/chart?cht=tx&chl=F(x)=\frac{|f(x)-1.3|}{2-f_{min}})
 
+![](http://chart.apis.google.com/chart?cht=tx&chl=F(x)=\frac{|c(x)-c_{min}|}{1500-c_{min}})
 
-(2)
 
 C(x)=(c(x)- c_min)/(1500- c_min )
 	
