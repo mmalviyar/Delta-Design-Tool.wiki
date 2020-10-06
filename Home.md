@@ -67,8 +67,9 @@ DDG tool can be accessed directly without installing but will need access to MAT
 **DDG Tool GUI**
 We mainly programmed the DDG tool using MATLAB App designer and supporting modules with object oriented programming. DDG tool works with MATLAB 2019 or higher with App designer functionality and can be accessed via Opener.mlapp in the package. This would open up a prompt window asking for participant number (Figure Below). After entering the participant number, designer can access to the program and sketch their design with real-time performance evaluation.
 
+
 **DDG Tool data collection**
-The sequential data is stored as series of object files after each events. This files are named as per convention:- * XState_A.mat 
+The sequential data is stored as series of object files after each events. This files are named as per convention:- XState_A.mat, where X is the participant number and A is the action number at given point of design. In addition, the DDG tool store the time and action log as table (Xactiondata.mat). Using these information, a researcher can use a variety of sequential learning algorithms and statistics to extract design heuristics.
 
 
 
@@ -80,13 +81,15 @@ A successful demonstration of the study based on this tool is presented in []. A
 
 [2]	C. McComb, J. Cagan, and K. Kotovsky, “Rolling with the punches: An examination of team performance in a design task subject to drastic changes,” Des. Stud., vol. 36, no. C, pp. 99–121, 2015, doi: 10.1016/j.destud.2014.10.001.
 
-[3]	L. L. Bucciarelli, “Delta Design Game,” 1991. [Online]. Available: http://ocw.mirror.ac.za/NR/rdonlyres/Aeronautics-and-Astronautics/16-00Introduction-to-Aerospace-Engineering-and-DesignSpring2003/405313D0-C7F9-4AB4-896C-11DD7339F372/0/intro.pdf.
+[3]	L. L. Bucciarelli, “Delta Design Game,” 1991. [Online]. Available: http://ocw.mirror.ac.za/NR/rdonlyres/Aeronautics-and-Astronautics/16-00 Introduction-to-Aerospace-Engineering-and-DesignSpring2003/405313D0-C7F9-4AB4-896C-11DD7339F372/0/intro.pdf.
 
 [4]	S. Oberoi, S. Finger, and E. Rosé, “Online Implementation of the Delta Design Game for Analyzing Collaborative Team Practices,” 2013, doi: 10.1115/detc2013-13319.
 
 [5]	Mathworks, “MATLAB APP DESIGNER.” Mathworks, 2019, [Online]. Available: https://www.mathworks.com/products/matlab/app-designer.html.
 
 [6]	G. Michelle, S. Sheppard, and S. R. Brunhaver, “Revamping Delta Design for Introductory Mechanics,” 2012.
+
+[7]    M. Malviya, “Characterizing Implicit Cognitive Process across Engineering Design contexts using Machine Learning,” The Pennsylvania State University, 2020.
 
 
 
