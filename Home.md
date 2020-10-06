@@ -3,11 +3,10 @@
 # Delta Design Game Background
 
 The delta design game (DDG) is situated on an imaginary planet called Delta P, which differs in several ways from Earth. Delta P is a planned flat world comprising a two-dimensional space (See Figure 1), in which we challenge the designers to build a residence for the inhabitants of Delta P using red and blue triangles called deltas. These different colored deltas have different properties: red deltas provide heat and blue deltas have a cooling effect. 
+
 In Bucciarelli’s original conception of the DDG, four students, each with a different role, form a design team and are tasked to design a structure which meets the client requirements. Later, Grau and colleagues [6] modified the original game to be more time sensitive and provide a modified set of constraints: First, the design must be thermally stable (no more than two red triangles should be placed close to each other) and aesthetically optimized (where the total number of blue deltas cannot be more than 60% of total deltas and no more than three blue triangles should be placed together). In addition to aesthetics and thermal constraints, there are other geometrical constraints which are also applied in DDG such as minimum door length, minimum internal area, and ratio of inner and outer perimeter. Grau’s modified DDG also operationalized the challenge for students in a structural mechanics class, in which the time to complete the challenge was shortened to an hour. 
 
 
-
-# Objective function Description
 ![](https://github.com/mmalviyar/Delta-Design-Tool/blob/master/Files/Picture1.png)
 
 
@@ -19,16 +18,16 @@ We also designed a control panel to provide a way to mitigate accidental mistake
 As a researcher, you can define you own objective function to evaluate the performance of a designer. As an example we developed a default objective function for evaluating the individual designer's performance as they played the game. The constraints related to the properties of the red and blue deltas and the overarching storyboard of the game remained the same as in []; however, individuals can also complete the challenge in 45 minutes. One of the main objectives for the designer is to achieve a low-cost design with optimum factor of safety (FOS). We defined the maximum cost of residence to be $1500 as per original game rules. We defined the target FOS to be 1.3, which strikes an optimum balance between over-designing and under-designing [6]. A summary of the objectives is presented in Table 1.
 
 
-Table 1: Delta Design Challenge Objectives and Constraints
-	Objective	Description
-Main Objective	Cost		Cost of the design should be less than $1500
-	Strength		Minimum factor of safety of the design should be greater than 1
-Constraints	Thermal		No more than two adjacent red deltas 
-	Aesthetic		No more than three adjacent blue deltas
-	Smoother Exterior and an Angular Interior
-	Total number of blue deltas may not exceed 60% of the total number of deltas
-	Spatial		Doorway length must be between 5 and 10m
-	Minimum Interior Area of 100 quarter-deltas
+**Main Objective	**
+*         Cost		Cost of the design should be less than 500
+* 	Strength		Minimum factor of safety of the design should be greater than 1
+**Constraints**	
+*        Thermal		No more than two adjacent red deltas 
+* 	Aesthetic		No more than three adjacent blue deltas
+* 	Smoother Exterior and an Angular Interior
+* 	Total number of blue deltas may not exceed 60% of the total number of deltas
+* 	Spatial		Doorway length must be between 5 and 10m
+* 	Minimum Interior Area of 100 quarter-deltas
 
 To judge and compare the designs of residence by participants analytically, we developed a normalized design score based on FOS and cost, calculated in Equations 1-3. The design score varies from 0 (lowest score) to 1 (highest score), such that if the design does not meet the requirement, the client satisfaction score is zero. The normalized design score is given by
 
