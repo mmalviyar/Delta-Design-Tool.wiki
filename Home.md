@@ -26,9 +26,9 @@ As a researcher, you can define you own objective function to evaluate the perfo
 **Constraints**	
 * Thermal: No more than two adjacent red deltas 
 * Aesthetics: 
-1.No more than three adjacent blue deltas
-1.Smoother Exterior and an Angular Interior
-1.Total number of blue deltas may not exceed 60% of the total number of deltas
+1. No more than three adjacent blue deltas
+1. Smoother Exterior and an Angular Interior
+1. Total number of blue deltas may not exceed 60% of the total number of deltas
 * Spatial	: 
 1. Doorway length must be between 5 and 10m
 1. Minimum Interior Area of 100 quarter-deltas
