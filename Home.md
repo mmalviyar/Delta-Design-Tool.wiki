@@ -1,5 +1,12 @@
 **Welcome to the Delta-Design-Tool wiki!**
 
+
+# Motivation
+
+Studying human design heuristics in a configuration occasionally are conducted through interactive digits tools [1], [2]. However, these tools are based on known problems to designers such as truss design and heat transfer design. In contrast, we present an interactive design tool based on a skewed design problem called Delta-Design Game (DDG). Delta-Design is a fictional design game developed by Bucciarelli [3], to teach students the social designing skills such as communications, trade-offs, and team-dynamics. 
+This game consists of a well-defined configuration design problem, but on a skewed physics system. Due to this anomaly in world, this makes it challenging for designers to apply existing domain knowledge and design heuristics. However, the objectives in the design problem are identical to typical configuration design problems, therefore, making it a research tool suitable for studying designing for structurally similar novel problem.
+
+
 # Delta Design Game Background
 
 The delta design game (DDG) is situated on an imaginary planet called Delta P, which differs in several ways from Earth. Delta P is a planned flat world comprising a two-dimensional space (See Figure 1), in which we challenge the designers to build a residence for the inhabitants of Delta P using red and blue triangles called deltas. These different colored deltas have different properties: red deltas provide heat and blue deltas have a cooling effect. 
