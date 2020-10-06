@@ -37,7 +37,7 @@ g(x)= 1-0.5*(F(x)+C(x))
 	
 (1)
 where the Factor of Safety, F(x), and cost  C(x)  of the design are governed by 	
-![](http://chart.apis.google.com/chart?cht=tx&chl=F(x)=\frac{|f(x)-1.3|}{2-f_{min}}
+![](http://chart.apis.google.com/chart?cht=tx&chl=F(x)=\frac{|f(x)-1.3|}{2-f_{min}})
 
 
 (2)
