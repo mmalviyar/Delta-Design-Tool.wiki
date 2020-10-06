@@ -18,11 +18,13 @@ We also designed a control panel to provide a way to mitigate accidental mistake
 As a researcher, you can define you own objective function to evaluate the performance of a designer. As an example we developed a default objective function for evaluating the individual designer's performance as they played the game. The constraints related to the properties of the red and blue deltas and the overarching storyboard of the game remained the same as in []; however, individuals can also complete the challenge in 45 minutes. One of the main objectives for the designer is to achieve a low-cost design with optimum factor of safety (FOS). We defined the maximum cost of residence to be $1500 as per original game rules. We defined the target FOS to be 1.3, which strikes an optimum balance between over-designing and under-designing [6]. A summary of the objectives is presented in Table 1.
 
 
-**Main Objective	**
-*         Cost		Cost of the design should be less than 500
+**Main Objective**
+
+*       Cost		Cost of the design should be less than 500
 * 	Strength		Minimum factor of safety of the design should be greater than 1
+
 **Constraints**	
-*        Thermal		No more than two adjacent red deltas 
+*       Thermal		No more than two adjacent red deltas 
 * 	Aesthetic		No more than three adjacent blue deltas
 * 	Smoother Exterior and an Angular Interior
 * 	Total number of blue deltas may not exceed 60% of the total number of deltas
