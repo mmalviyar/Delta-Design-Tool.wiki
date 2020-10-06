@@ -5,4 +5,48 @@
 The delta design game (DDG) is situated on an imaginary planet called Delta P, which differs in several ways from Earth. Delta P is a planned flat world comprising a two-dimensional space (See Figure 1), in which we challenge the designers to build a residence for the inhabitants of Delta P using red and blue triangles called deltas. These different colored deltas have different properties: red deltas provide heat and blue deltas have a cooling effect. 
 In Bucciarelli’s original conception of the DDG, four students, each with a different role, form a design team and are tasked to design a structure which meets the client requirements. Later, Grau and colleagues [6] modified the original game to be more time sensitive and provide a modified set of constraints: First, the design must be thermally stable (no more than two red triangles should be placed close to each other) and aesthetically optimized (where the total number of blue deltas cannot be more than 60% of total deltas and no more than three blue triangles should be placed together). In addition to aesthetics and thermal constraints, there are other geometrical constraints which are also applied in DDG such as minimum door length, minimum internal area, and ratio of inner and outer perimeter. Grau’s modified DDG also operationalized the challenge for students in a structural mechanics class, in which the time to complete the challenge was shortened to an hour. 
 
+# Include image
+
+# Objective function Description
+
+# Software Introduction
+To facilitate design and data collection, we developed a graphical user interface (GUI) using MATLAB’s App designer [5], as shown in Figure 1. Besides facilitating the virtual design, we also focused on providing a more authentic design environment by embedding client feedback as a feature in the tool. The back end of the GUI tests the design score and satisfaction of constraints in real-time. The GUI also does not allow for impossible design features (for example, overlapping delta triangles). There are nine design actions that can be performed to complete the challenge. We place these actions on three different panels based on their roles. Table 2 explains the specific function of each of the actions in the Compose and Revise sub-panels. All actions performed in the GUI are recorded for later analysis to study design heuristics. There are three message boxes in GUI: Delta World Status, Design Feedback, and Participant Information. The “Delta Status” message box displays the success or an error message corresponding to a designer’s actions. The “Participant Information” box displays the participant number, time left for the study and number of deltas. The “Design Score” message box is an essential feature for making this GUI a real-life experience, providing real-time insight as to the constraints when designs do not meet requirements. 
+We also designed a control panel to provide a way to mitigate accidental mistakes. For example, if a designer accidentally deletes a triangle, they can use the UNDO function to return to the previous state. We added a panel at bottom for an overview of design constraints and objective function details. 
+
+# Objective Function Description:
+In the present study, we sought to develop a digital version of the Delta Design game that could collect design behaviors throughout the game from single individual designers as they played the game. The constraints related to the properties of the red and blue deltas and the overarching storyboard of the game remained the same; however, individuals can also complete the challenge in 60-90 minutes. One of the main objectives for the designer is to achieve a low-cost design with optimum factor of safety (FOS). We defined the maximum cost of residence to be $1500 as per original game rules. We defined the target FOS to be 1.3, which strikes an optimum balance between over-designing and under-designing [6]. A summary of the objectives is presented in Table 1.
+
+
+
+
+Table 1: Delta Design Challenge Objectives and Constraints
+	Objective	Description
+Main Objective	Cost		Cost of the design should be less than $1500
+	Strength		Minimum factor of safety of the design should be greater than 1
+Constraints	Thermal		No more than two adjacent red deltas 
+	Aesthetic		No more than three adjacent blue deltas
+	Smoother Exterior and an Angular Interior
+	Total number of blue deltas may not exceed 60% of the total number of deltas
+	Spatial		Doorway length must be between 5 and 10m
+	Minimum Interior Area of 100 quarter-deltas
+
+To judge and compare the designs of residence by participants analytically, we developed a normalized design score based on FOS and cost, calculated in Equations 1-3. The design score varies from 0 (lowest score) to 1 (highest score), such that if the design does not meet the requirement, the client satisfaction score is zero. The normalized design score is given by
+
+
+g(x)= 1-0.5*(F(x)+C(x))
+	
+(1)
+where the Factor of Safety, F(x), and cost  C(x)  of the design are governed by 	
+
+F(x)=(|f(x)- 1.3|)/(2- f_min ),
+	
+
+(2)
+
+C(x)=(c(x)- c_min)/(1500- c_min )
+	
+
+(3)
+In these equations, x represents the design generated by designer, c(x) is the cost of the design and f(x) is factor of safety. Factor of safety represents the strength of residence and is mainly depended on topology of structure and position of anchors, whereas cost of the residence is depended on number of red and blue deltas and adjacent connections between deltas. By default, we define minimum cost of the design possible 〖(c〗_min) and minimum factor of safety 〖(f〗_min) as $600 and 1.3
+
 
