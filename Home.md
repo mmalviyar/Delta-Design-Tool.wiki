@@ -68,6 +68,9 @@ DDG tool can be accessed directly without installing but will need access to MAT
 We mainly programmed the DDG tool using MATLAB App designer and supporting modules with object oriented programming. DDG tool works with MATLAB 2019 or higher with App designer functionality and can be accessed via Opener.mlapp in the package. This would open up a prompt window asking for participant number (Figure Below). After entering the participant number, designer can access to the program and sketch their design with real-time performance evaluation.
 
 **DDG Tool data collection**
+The sequential data is stored as series of object files after each events. This files are named as per convention:- ***XState_A.mat***
+***
+
 
 
 
